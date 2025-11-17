@@ -4,11 +4,9 @@ import Image from "next/image";
 
 // Components
 import Navbar from "../components/navbar";
-import HeroSection from "../components/herosection";
 import WorkSection from "../components/worksection";
 import ServiceSection from "../components/servicesection";
 import ContactSection from "../components/contactsection";
-import Footer from "../components/footer";
 
 // Bootstrap
 import { Container } from "react-bootstrap";
@@ -22,21 +20,22 @@ export default function Home() {
     <div>
       <Navbar />
       <main>
-        <HeroSection></HeroSection>
         <Container className="my-5">
           <Row className="my-4">
             <Col md={6} className="align-self-center mb-3">
-              <h2>About Us</h2>
-              <h6>What We Do?</h6>
+              <h2>MbahKomikEUY</h2>
+              <h6>NAME : CORNELIUS CLARENCE</h6>
+              <h6>NIM  : 535240076</h6>
               <p>
-                We are one of Indonesia’s most complete comic stores, offering a wide range of titles from popular publishers to rare finds. Our platform lets you explore detailed information about any comic before you buy it, ensuring you always get the right choice. With just one tap, your order can be delivered straight to your home—simple, fast, and convenient.
+                Ini adalah web yang saya buat sebagai tempat orang untuk saling bertukar dan menjual buku komik atau mencari komik yang mereka inginkan.
               </p>
-              <Button variant="info">Learn More</Button>
             </Col>
             <Col md={6}>
               <p>
-                <Image src="/images/about.jpg" alt="About Us" width={500}
-                height={800}></Image>
+                <Image src="/images/images.jpeg" alt="About Us" width={500}
+                height={400}
+                length={400}>
+                </Image>
               </p>
             </Col>
           </Row>
@@ -48,7 +47,6 @@ export default function Home() {
         <section id="contact">
           <ContactSection></ContactSection>
         </section>
-        <Footer></Footer>
       </main>
     </div>
   );

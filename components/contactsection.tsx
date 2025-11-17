@@ -8,7 +8,7 @@ function ContactSection() {
                 <Col md={12} className="mb-3">
                     <Card className="text-center p-4">
                         <h2>Contact Us</h2>
-                        <p>Have questions about our comics, orders, or services? We’re here to help. Reach out to us anytime through email, phone, or our social channels, and our support team will get back to you as quickly as possible.</p>
+                        <p>Silahkan berikan saran dan pendapat anda tentnag experience anda memakai website kami.</p>
                         <Form className="mt-3 p-4 text-start">
                             <Form.Group className="mb-3" controlId="formName">
                                 <Form.Label>Name</Form.Label>
@@ -20,7 +20,7 @@ function ContactSection() {
                             </Form.Group>    
                             <Form.Group className="mb-3" controlId="formMessage">
                                 <Form.Label>Message</Form.Label>
-                                <Form.Control as="textarea" rows={15} placeholder="Enter your message" required></Form.Control>
+                                <Form.Control as="textarea" rows={8} placeholder="Enter your message" required></Form.Control>
                             </Form.Group>
                             <Button variant="primary" type="submit">
                                 Submit
